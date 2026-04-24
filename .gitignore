@@ -1,0 +1,11 @@
+# Ignore runtime/data files
+otp-data/
+logs/
+backup/
+
+# Ignore large/generated files
+*.log
+graph.obj
+
+# System files
+.DS_Store
